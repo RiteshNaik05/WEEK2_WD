@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins',sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/*Header*/
+header{
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* navigation */
+nav{
+    background-color: #2563eb;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a{
+    padding: 5px;
+    border: 1px solid white;
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: 600;
+    border-radius: 5%;
+}
+
+/* Sections */
+section{
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Heading */
+h2{
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+ul{
+    padding-left: 25px;
+}
+
+/* Project Cards */
+article{
+    background-color: #e8f0ff;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+/* Contact Form */
+input,textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+/* Footer */
+footer{
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* Navigation Hover Effect */
+
+nav a{
+    transition: 0.3s ease;
+}
+
+nav a:hover{
+    color: #ffd700;
+    text-decoration: underline;
+}
+
+/* Button styling */
+button{
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+
+/* Button Hover Effect */
+button:hover{
+    background-color: #1e3a8a;
+    transform: scale(1.05);
+}
+
+/* Project Card Hover Effect */
+article{
+    transition: 0.3s ease;
+}
+
+article:hover{
+    transform: translate(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Project Section */
+#projects{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Project Heading */
+#projects h2{
+    width: 100%;
+}
+
+/* Project Cards */
+#projects article{
+flex: 1 1 250px;
+margin: 0;
+padding: 20px;
+background-color: #e8f0ff;
+border-radius: 10px;
+transition: 0.3s ease;
+}
+
+/* Project Card Hover */
+#projects article:hover{
+    transform: translate(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/*Mobile Responsive Design*/
+@media screen and (max-width:768px) {
+    header{
+        padding: 20px 10px;
+    }
+
+    header h1{
+        font-size: 24px;
+    }
+
+    nav{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a{
+        margin: 5px;
+    }
+
+    section{
+        margin: 12px;
+        padding: 15px;
+    }
+
+    #projects{flex-direction: column;}
+
+    #projects article{width: 100%;}
+    
+    input,textarea{
+        width: 100%;
+    }
+}
